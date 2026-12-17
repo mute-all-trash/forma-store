@@ -4,6 +4,14 @@
 
 Открыть: https://mute-all-trash.github.io/forma-store/
 
+## Стек
+
+- HTML5 и CSS3: Grid, Flexbox, media queries, без UI-фреймворков.
+- JavaScript без библиотек и сборки.
+- `localStorage` для корзины и избранного.
+- Шрифт DM Sans с Google Fonts, фотографии товаров с Unsplash.
+- GitHub Pages для хостинга.
+
 ## Что работает
 
 - Каталог из 8 товаров, фильтры по категориям, поиск по названию и сортировка по цене.
